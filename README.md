@@ -25,5 +25,3 @@ The Campus Expense Agent helps students monitor their spending, manage budgets, 
 3. Run the notebook cells.
 4. Interact with the expense agent through its interface.
 
-## Author
-Pragathi M
